@@ -1,0 +1,4 @@
+interface:
+  display_name: "Klozon PPT"
+  short_description: "按汇报目标组织内容，逐页自由排版和生成配图，制作可编辑的蓝白演示文稿"
+  default_prompt: "请用 $klozon-ppt 按本次听众和材料设计汇报顺序，逐页灵活排版，生成独立配图和带演讲备注的蓝白可编辑 PPT。"
